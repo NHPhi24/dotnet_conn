@@ -180,3 +180,4 @@ E:\project\Dotnet\MyApi\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows
 E:\project\Dotnet\MyApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
 E:\project\Dotnet\MyApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 E:\project\Dotnet\MyApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\project\Dotnet\MyApi\obj\Debug\net10.0\MyApi.sourcelink.json
